@@ -46,7 +46,7 @@ locals {
 }
 
 module "scenario" {
-  source       = "../app/cloudgoat/scenarios/aws/vulnerable_lambda/terraform"
+  source       = "./scenario"
   profile      = var.profile
   region       = var.region
   cgid         = local.cgid
